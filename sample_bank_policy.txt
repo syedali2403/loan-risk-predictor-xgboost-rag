@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION POLICY — NOT A REAL BANK POLICY
+
+This sample document exists only to demonstrate retrieval-augmented question answering.
+A real lender's eligibility criteria, interest rates, fees, documentation requirements,
+and approval rules must be obtained from that lender's current official policy.
+
+Demonstration note: Applicants may be asked to provide identity, income, and employment
+information. The fictional example does not define actual eligibility thresholds or
+guarantee approval. A trained human reviewer must assess any real application.

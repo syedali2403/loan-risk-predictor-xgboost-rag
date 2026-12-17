@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.py[cod]\nmodels/\noutputs/\n.env\nchroma_db/\n
